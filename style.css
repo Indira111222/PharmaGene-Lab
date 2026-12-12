@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8fa;
+    color: #203448;
+    line-height: 1.7;
+}
+
+header {
+    background: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #42d6c5;
+}
+
+.hero {
+    min-height: 430px;
+    padding: 90px 10%;
+    background: linear-gradient(120deg, #102b46, #176b78);
+    color: white;
+}
+
+.subtitle {
+    color: #55dfcf;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 750px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background: #35c9b6;
+    color: #102b46;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 65px 10%;
+}
+
+h2 {
+    color: #123c59;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.drug-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.drug-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(20, 55, 75, 0.08);
+    font-size: 18px;
+    font-weight: bold;
+    border-left: 4px solid #35c9b6;
+}
+
+.drug-card span {
+    display: block;
+    color: #168b8b;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
